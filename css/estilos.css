@@ -1,0 +1,1381 @@
+/* =====================================================
+   PALETA DE COLORES: ROSA, CREMA Y BLANCO
+===================================================== */
+
+:root {
+    color-scheme: light;
+
+    --rosa-900: #71394F;
+    --rosa-800: #8E4C65;
+    --rosa-700: #B65F7C;
+    --rosa-500: #D58AA5;
+    --rosa-100: #FBEAF0;
+
+    --crema: #E8D2B9;
+    --crema-clara: #F1DDC8;
+    --crema-suave: #FFF1E4;
+
+    --blanco: #FFFCFA;
+    --fondo: #FFF9F6;
+
+    --texto: #49343D;
+    --texto-suave: #78656D;
+
+    --borde: #EBDDE1;
+
+    --sombra: rgba(113, 57, 79, 0.10);
+    --sombra-fuerte: rgba(113, 57, 79, 0.16);
+
+    --header-bg: rgba(255, 252, 250, 0.94);
+
+    --hero-inicio: #FFF1F4;
+    --hero-fin: #FFF9F5;
+}
+
+
+/* =====================================================
+   MODO OSCURO
+===================================================== */
+
+body.modo-oscuro {
+    color-scheme: dark;
+
+    --rosa-900: #F6DDE6;
+    --rosa-800: #E9B6C8;
+    --rosa-700: #E8A0B8;
+    --rosa-500: #D989A4;
+    --rosa-100: #452C37;
+
+    --crema: #D7BFA8;
+    --crema-clara: #E7CBB2;
+    --crema-suave: #352B2D;
+
+    --blanco: #251F24;
+    --fondo: #1D191D;
+
+    --texto: #F8EDF1;
+    --texto-suave: #D0BBC4;
+
+    --borde: #49353F;
+
+    --sombra: rgba(0, 0, 0, 0.22);
+    --sombra-fuerte: rgba(0, 0, 0, 0.34);
+
+    --header-bg: rgba(37, 31, 36, 0.96);
+
+    --hero-inicio: #30212A;
+    --hero-fin: #211D22;
+}
+
+
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+::selection {
+    color: var(--blanco);
+    background: var(--rosa-700);
+}
+
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    min-height: 70px;
+    padding: 0 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+
+    background: var(--header-bg);
+
+    border-bottom: 1px solid var(--borde);
+
+    box-shadow: 0 4px 18px var(--sombra);
+
+    backdrop-filter: blur(12px);
+
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.encabezado {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nombre {
+    color: var(--rosa-900);
+
+    font-size: 1.4rem;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+
+    white-space: nowrap;
+}
+
+.nombre span {
+    color: var(--rosa-700);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+nav ul a {
+    position: relative;
+
+    display: inline-block;
+
+    padding: 24px 0;
+
+    color: var(--rosa-900);
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    transition: color 0.25s ease;
+}
+
+nav ul a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 17px;
+
+    height: 2px;
+
+    background: var(--rosa-500);
+
+    transform: scaleX(0);
+    transform-origin: center;
+
+    transition: transform 0.25s ease;
+}
+
+nav ul a:hover {
+    color: var(--rosa-700);
+}
+
+nav ul a:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* =====================================================
+   BOTÓN DEL MENÚ MÓVIL
+===================================================== */
+
+.menu-toggle {
+    display: none;
+
+    padding: 6px 8px;
+
+    color: var(--rosa-900);
+    background: transparent;
+
+    border: 0;
+
+    cursor: pointer;
+
+    font-size: 23px;
+}
+
+
+/* =====================================================
+   BOTÓN DE MODO CLARO Y OSCURO
+===================================================== */
+
+.tema-toggle {
+    display: inline-grid;
+    place-items: center;
+
+    flex: 0 0 42px;
+
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid var(--borde);
+    border-radius: 50%;
+
+    color: var(--rosa-900);
+    background: var(--rosa-100);
+
+    cursor: pointer;
+
+    font-size: 17px;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.tema-toggle:hover {
+    transform: translateY(-3px) rotate(-10deg);
+    background: var(--crema-suave);
+}
+
+.tema-toggle:active {
+    transform: scale(0.94);
+}
+
+
+/* =====================================================
+   PRESENTACIÓN PRINCIPAL
+===================================================== */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(40px, 6vw, 80px);
+
+    min-height: 560px;
+
+    padding: 75px 7%;
+
+    margin: 0 auto;
+
+    background:
+        radial-gradient(
+            circle at 88% 18%,
+            rgba(213, 138, 165, 0.18),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 8% 88%,
+            rgba(232, 210, 185, 0.30),
+            transparent 23%
+        ),
+        linear-gradient(
+            135deg,
+            var(--hero-inicio) 0%,
+            var(--blanco) 48%,
+            var(--hero-fin) 100%
+        );
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    pointer-events: none;
+
+    border-radius: 50%;
+}
+
+.hero::before {
+    width: 360px;
+    height: 360px;
+
+    left: -230px;
+    top: 80px;
+
+    border: 28px solid rgba(213, 138, 165, 0.12);
+}
+
+.hero::after {
+    width: 420px;
+    height: 420px;
+
+    right: -280px;
+    bottom: -250px;
+
+    border: 34px solid rgba(232, 210, 185, 0.30);
+}
+
+.hero-imagen,
+.hero-texto {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-imagen {
+    flex: 0 0 280px;
+    text-align: center;
+}
+
+.hero-imagen img {
+    display: block;
+
+    width: 280px;
+    height: 280px;
+
+    margin: 0 auto;
+
+    object-fit: cover;
+
+    border: 3px solid var(--blanco);
+
+    border-right-color: var(--crema);
+    border-bottom-color: var(--crema);
+
+    border-radius: 28px;
+
+    box-shadow: 0 18px 40px var(--sombra-fuerte);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.hero-imagen img:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 22px 45px var(--sombra-fuerte);
+}
+
+
+/* =====================================================
+   REDES SOCIALES
+===================================================== */
+
+.redes {
+    display: flex;
+    justify-content: center;
+
+    gap: 16px;
+
+    margin-top: 20px;
+}
+
+.redes a {
+    display: grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    color: var(--blanco);
+    background: var(--rosa-900);
+
+    border-radius: 50%;
+
+    font-size: 18px;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        color 0.25s ease;
+}
+
+.redes a:hover {
+    color: var(--rosa-900);
+    background: var(--crema-clara);
+
+    transform: translateY(-4px);
+}
+
+
+/* =====================================================
+   TEXTO DE PRESENTACIÓN
+===================================================== */
+
+.hero-texto {
+    max-width: 620px;
+    padding: 10px 0;
+}
+
+.detalle-titulo {
+    display: inline-block;
+
+    margin-bottom: 18px;
+    padding: 8px 14px;
+
+    color: var(--rosa-700);
+    background: var(--rosa-100);
+
+    border-left: 4px solid var(--crema);
+
+    border-radius: 0 8px 8px 0;
+
+    font-size: 0.8rem;
+    font-weight: 750;
+    letter-spacing: 1.6px;
+}
+
+.hero h2 {
+    color: var(--rosa-900);
+
+    font-size: clamp(2.3rem, 5vw, 4.2rem);
+
+    line-height: 1.12;
+
+    margin: 0 0 15px;
+
+    letter-spacing: -2px;
+}
+
+.hero h2 span {
+    display: inline;
+    color: var(--rosa-700);
+}
+
+.subtitulo-hero {
+    color: var(--rosa-800);
+
+    font-size: 1.3rem;
+
+    margin: 0 0 24px;
+}
+
+.hero p {
+    max-width: 650px;
+
+    color: var(--texto-suave);
+
+    font-size: 1rem;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+
+/* =====================================================
+   SECCIONES GENERALES
+===================================================== */
+
+.tecnologias,
+.proyectos {
+    padding: 80px 7%;
+}
+
+.tecnologias {
+    background: var(--blanco);
+}
+
+.proyectos {
+    background: var(--fondo);
+}
+
+.tecnologias h2,
+.proyectos h2 {
+    position: relative;
+
+    width: fit-content;
+
+    margin: 0 auto 12px;
+
+    color: var(--rosa-900);
+
+    font-size: clamp(1.8rem, 4vw, 2.3rem);
+
+    text-align: center;
+}
+
+.tecnologias h2::before,
+.proyectos h2::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 38px;
+    height: 3px;
+
+    margin-right: 12px;
+    margin-bottom: 7px;
+
+    background: var(--crema);
+
+    border-radius: 5px;
+}
+
+.seccion-intro {
+    color: var(--texto-suave);
+
+    text-align: center;
+
+    line-height: 1.7;
+
+    margin: 0 auto 42px;
+}
+
+
+/* =====================================================
+   TARJETAS DE TECNOLOGÍAS
+===================================================== */
+
+.grid-tecnologias {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(240px, 1fr)
+    );
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    gap: 24px;
+}
+
+.card-tecnologia {
+    background: var(--blanco);
+
+    padding: 27px 22px;
+
+    border: 1px solid var(--borde);
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px var(--sombra);
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.card-tecnologia:hover {
+    transform: translateY(-6px);
+
+    border-color: var(--rosa-500);
+
+    box-shadow: 0 15px 32px var(--sombra-fuerte);
+}
+
+.card-tecnologia h3 {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 0 0 25px;
+
+    color: var(--rosa-900);
+
+    font-size: 1.05rem;
+}
+
+.card-tecnologia h3::before {
+    content: "";
+
+    width: 10px;
+    height: 10px;
+
+    flex: 0 0 10px;
+
+    background: var(--rosa-500);
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 0 5px var(--rosa-100);
+}
+
+
+/* =====================================================
+   ICONOS DE TECNOLOGÍAS
+===================================================== */
+
+.tec-iconos {
+    display: flex;
+
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.tec-iconos i,
+.tec-iconos img {
+    width: 40px;
+    height: 40px;
+
+    font-size: 38px;
+
+    object-fit: contain;
+
+    transition:
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+.tec-iconos i:hover,
+.tec-iconos img:hover {
+    transform: translateY(-4px) scale(1.08);
+
+    filter: drop-shadow(
+        0 5px 8px rgba(182, 95, 124, 0.25)
+    );
+}
+
+.tecnologia {
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+
+    width: 82px;
+
+    flex: 0 0 auto;
+
+    gap: 9px;
+}
+
+.tecnologia span {
+    color: var(--texto-suave);
+
+    font-size: 12px;
+    line-height: 1.4;
+
+    text-align: center;
+}
+
+
+/* =====================================================
+   PROYECTOS
+===================================================== */
+
+.proyectos > .seccion-intro {
+    margin-bottom: 38px;
+}
+
+.proyecto {
+    max-width: 1050px;
+
+    margin: 0 auto 28px;
+
+    padding: 24px;
+
+    background: var(--blanco);
+
+    border: 1px solid var(--borde);
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px var(--sombra);
+
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.proyecto-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 22px;
+}
+
+.proyecto-header h3 {
+    margin: 0;
+
+    color: var(--rosa-900);
+
+    font-size: 1.2rem;
+}
+
+.proyecto-links {
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+.proyecto-links a {
+    padding: 9px 13px;
+
+    color: var(--rosa-700);
+    background: var(--rosa-100);
+
+    border: 1px solid transparent;
+    border-radius: 9px;
+
+    font-size: 0.83rem;
+    font-weight: 700;
+
+    transition:
+        color 0.25s ease,
+        background-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.proyecto-links a:hover {
+    color: var(--blanco);
+    background: var(--rosa-700);
+
+    transform: translateY(-2px);
+}
+
+.proyecto-contenido {
+    display: grid;
+
+    grid-template-columns:
+        minmax(210px, 0.75fr)
+        minmax(300px, 1.25fr);
+
+    gap: 28px;
+
+    margin-bottom: 22px;
+}
+
+.proyecto-info {
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+}
+
+.proyecto-tecnologias {
+    display: flex;
+
+    gap: 14px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 18px;
+}
+
+.proyecto-tecnologias i {
+    color: var(--rosa-700);
+
+    font-size: 31px;
+}
+
+.proyecto-info p {
+    color: var(--texto-suave);
+
+    line-height: 1.8;
+
+    margin: 0;
+
+    text-align: left;
+}
+
+.proyecto-demo img {
+    display: block;
+
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+
+    border-radius: 14px;
+
+    border: 1px solid var(--borde);
+
+    transition: transform 0.3s ease;
+}
+
+.proyecto-demo img:hover {
+    transform: scale(1.015);
+}
+
+
+/* =====================================================
+   GALERÍA DE PROYECTOS
+===================================================== */
+
+.proyecto-galeria {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 14px;
+}
+
+.proyecto-galeria img {
+    display: block;
+
+    width: 100%;
+    height: 130px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    border: 1px solid var(--borde);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.proyecto-galeria img:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px var(--sombra-fuerte);
+}
+
+
+/* =====================================================
+   CONTACTO
+===================================================== */
+
+.contacto {
+    max-width: 1050px;
+
+    margin: 35px auto 75px;
+
+    padding: 32px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 22px;
+
+    background: linear-gradient(
+        110deg,
+        var(--rosa-100) 0%,
+        var(--blanco) 60%,
+        var(--crema-suave) 100%
+    );
+
+    border: 1px solid var(--borde);
+    border-radius: 22px;
+
+    box-shadow: 0 10px 30px var(--sombra);
+}
+
+.contacto-icono {
+    display: grid;
+    place-items: center;
+
+    width: 58px;
+    height: 58px;
+
+    flex: 0 0 58px;
+
+    color: var(--rosa-700);
+    background: var(--plata);
+
+    border: 1px solid var(--borde);
+    border-radius: 50%;
+
+    font-size: 24px;
+}
+
+.contacto-texto {
+    flex: 1;
+}
+
+.contacto h2 {
+    margin: 0 0 8px;
+
+    color: var(--rosa-900);
+
+    font-size: 1.6rem;
+}
+
+.contacto p {
+    margin: 0;
+
+    color: var(--texto-suave);
+
+    line-height: 1.7;
+}
+
+.contacto strong {
+    color: var(--rosa-700);
+}
+
+.boton-contacto {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 14px 23px;
+
+    color: #FFFFFF;
+    background: var(--rosa-900);
+
+    border: 1px solid transparent;
+    border-radius: 28px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    transition:
+        background-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.boton-contacto:hover {
+    background: var(--rosa-700);
+
+    transform: translateY(-3px);
+}
+
+
+/* =====================================================
+   TRANSICIÓN ENTRE TEMAS
+===================================================== */
+
+header,
+.hero,
+.tecnologias,
+.proyectos,
+.card-tecnologia,
+.proyecto,
+.contacto,
+.tema-toggle,
+.redes a,
+.proyecto-links a,
+.boton-contacto {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* =====================================================
+   AJUSTES VISUALES DEL MODO OSCURO
+===================================================== */
+
+body.modo-oscuro .hero {
+    background:
+        radial-gradient(
+            circle at 88% 18%,
+            rgba(217, 137, 164, 0.12),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 8% 88%,
+            rgba(232, 210, 185, 0.08),
+            transparent 23%
+        ),
+        linear-gradient(
+            135deg,
+            var(--hero-inicio) 0%,
+            var(--blanco) 48%,
+            var(--hero-fin) 100%
+        );
+}
+
+body.modo-oscuro .hero::before {
+    border-color: rgba(217, 137, 164, 0.12);
+}
+
+body.modo-oscuro .hero::after {
+    border-color: rgba(232, 210, 185, 0.12);
+}
+
+body.modo-oscuro .contacto {
+    background: linear-gradient(
+        110deg,
+        var(--rosa-100) 0%,
+        var(--blanco) 60%,
+        var(--crema-suave) 100%
+    );
+}
+
+body.modo-oscuro .contacto-icono {
+    color: var(--rosa-800);
+    background: var(--plata);
+}
+
+body.modo-oscuro .redes a:hover {
+    color: var(--texto);
+    background: var(--crema-clara);
+}
+
+
+/* =====================================================
+   EFECTOS DE ACCESIBILIDAD
+===================================================== */
+
+.tema-toggle:focus-visible,
+.menu-toggle:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--rosa-500);
+    outline-offset: 4px;
+}
+
+
+/* =====================================================
+   DISEÑO ADAPTABLE PARA TABLETS Y CELULARES
+===================================================== */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 0 4%;
+        gap: 14px;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    nav ul a {
+        font-size: 0.88rem;
+    }
+
+    .hero {
+        gap: 40px;
+        padding: 65px 5%;
+    }
+
+    .hero-imagen {
+        flex-basis: 240px;
+    }
+
+    .hero-imagen img {
+        width: 240px;
+        height: 240px;
+    }
+
+    .proyecto-contenido {
+        grid-template-columns: 1fr 1.2fr;
+    }
+
+}
+
+
+/* =====================================================
+   MENÚ MÓVIL
+===================================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        min-height: 64px;
+
+        display: flex;
+        flex-wrap: wrap;
+
+        align-items: center;
+
+        padding: 0 18px;
+
+        gap: 8px;
+    }
+
+    .encabezado {
+        flex: 1;
+
+        min-height: 64px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nombre {
+        font-size: 1.25rem;
+    }
+
+    .tema-toggle {
+        margin: 9px 0;
+    }
+
+    header nav {
+        display: none;
+
+        order: 3;
+
+        width: 100%;
+
+        margin-left: 0;
+
+        padding-bottom: 18px;
+    }
+
+    header nav.activo {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 2px;
+
+        width: 100%;
+    }
+
+    nav ul li {
+        width: 100%;
+    }
+
+    nav ul a {
+        display: block;
+
+        width: 100%;
+
+        padding: 12px 10px;
+
+        border-radius: 8px;
+    }
+
+    nav ul a:hover {
+        background: var(--rosa-100);
+    }
+
+    nav ul a::after {
+        display: none;
+    }
+
+
+    /* Presentación */
+
+    .hero {
+        flex-direction: column;
+
+        gap: 35px;
+
+        min-height: auto;
+
+        padding: 55px 22px 65px;
+
+        text-align: left;
+    }
+
+    .hero-imagen {
+        flex-basis: auto;
+    }
+
+    .hero-imagen img {
+        width: min(260px, 75vw);
+        height: min(260px, 75vw);
+    }
+
+    .hero-texto {
+        width: 100%;
+
+        max-width: 600px;
+    }
+
+    .hero h2 {
+        font-size: clamp(2rem, 7vw, 2.8rem);
+    }
+
+    .subtitulo-hero {
+        font-size: 1.1rem;
+    }
+
+    .hero p {
+        font-size: 0.96rem;
+    }
+
+
+    /* Tecnologías y proyectos */
+
+    .tecnologias,
+    .proyectos {
+        padding: 55px 20px;
+    }
+
+    .grid-tecnologias {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 16px;
+    }
+
+    .card-tecnologia {
+        padding: 22px 16px;
+    }
+
+    .card-tecnologia h3 {
+        font-size: 0.98rem;
+    }
+
+    .tec-iconos {
+        gap: 15px;
+    }
+
+    .proyecto {
+        padding: 18px;
+    }
+
+    .proyecto-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 14px;
+    }
+
+    .proyecto-contenido {
+        grid-template-columns: 1fr;
+    }
+
+    .proyecto-demo img {
+        height: auto;
+        max-height: 280px;
+    }
+
+    .proyecto-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .proyecto-galeria img {
+        height: 110px;
+    }
+
+
+    /* Contacto */
+
+    .contacto {
+        margin: 0 20px 55px;
+
+        padding: 25px 20px;
+
+        flex-wrap: wrap;
+    }
+
+    .contacto-texto {
+        min-width: calc(100% - 80px);
+    }
+
+    .boton-contacto {
+        width: 100%;
+    }
+
+}
+
+
+/* =====================================================
+   CELULARES PEQUEÑOS
+===================================================== */
+
+@media (max-width: 480px) {
+
+    .nombre {
+        font-size: 1.12rem;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+
+        letter-spacing: -1px;
+    }
+
+    .detalle-titulo {
+        font-size: 0.68rem;
+
+        letter-spacing: 1px;
+    }
+
+    .tecnologias h2,
+    .proyectos h2 {
+        font-size: 1.7rem;
+    }
+
+    .tecnologias h2::before,
+    .proyectos h2::before {
+        width: 22px;
+
+        margin-right: 7px;
+    }
+
+    .grid-tecnologias {
+        grid-template-columns: 1fr;
+    }
+
+    .proyecto-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .proyecto-galeria img {
+        height: 95px;
+    }
+
+    .proyecto-links a {
+        font-size: 0.78rem;
+    }
+
+}
+
+
+/* =====================================================
+   REDUCIR ANIMACIONES SI EL USUARIO LO PREFIERE
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
+}

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio | Eva Frias</title>
+
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <div class="encabezado">
+
+            <button class="menu-toggle"
+                    aria-label="Abrir menú"
+                    aria-expanded="false"
+                    type="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <a class="nombre" href="#inicio">
+                Eva <span>Frias</span>
+            </a>
+
+        </div>
+
+        <!-- NAVEGACIÓN -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#seccion2">Sobre mí</a></li>
+                <li><a href="#seccion3">Tecnologías</a></li>
+                <li><a href="#seccion4">Proyectos</a></li>
+                <li><a href="#seccion5">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- BOTÓN MODO CLARO / OSCURO -->
+        <button class="tema-toggle"
+                id="tema-toggle"
+                type="button"
+                aria-label="Activar modo oscuro"
+                title="Cambiar tema"
+                aria-pressed="false">
+
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+
+        </button>
+
+    </header>
+
+
+    <!-- PRESENTACIÓN -->
+    <section class="hero" id="inicio">
+
+        <div class="hero-imagen">
+
+            <img src="img/imagenportfolio.png" alt="Foto de perfil de Eva Frias">
+
+            <div class="redes">
+
+                <a href="mailto:evfrias07@gmail.com"
+                   aria-label="Enviar correo electrónico">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+                <a href="#"
+                   aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="#"
+                   aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-texto">
+
+            <div class="detalle-titulo">
+                DESARROLADORA | ESTUDIANTE
+            </div>
+
+            <h2 class="titulo-nombre" id="seccion2">
+                Hola, soy <span>Eva Frias</span>
+            </h2>
+
+            <h3 class="subtitulo-hero">
+                Desarrolladora y Estudiante de Sistemas
+            </h3>
+
+            <p>
+                Soy Estudiante avanzado de la Tecnicatura Superior en Análisis de Sistemas.
+                Mi experiencia combina el desarrollo de software y el soporte técnico.
+
+                Durante mi recorrido profesional he trabajado con programación en
+                C, C++, Python y tecnologías web, explorando constantemente nuevas
+                herramientas y metodologías para construir soluciones prácticas y
+                mejorar mis habilidades técnicas.
+
+                Actualmente me encuentro profundizando en el desarrollo de
+                aplicaciones web y móviles, con especial interés en las
+                Progressive Web Apps (PWA).
+
+                Creo firmemente en el aprendizaje continuo, la colaboración y el
+                uso de la tecnología como herramienta para transformar realidades
+                y generar nuevas oportunidades.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TECNOLOGÍAS -->
+    <section class="tecnologias">
+
+        <h2 id="seccion3">Tecnologías</h2>
+
+        <p class="seccion-intro">
+            Herramientas y lenguajes con los que trabajo y sigo aprendiendo.
+        </p>
+
+
+        <div class="grid-tecnologias">
+
+            <!-- LENGUAJES -->
+            <div class="card-tecnologia">
+
+                <h3>Lenguajes</h3>
+
+                <div class="tec-iconos">
+
+                    <div class="tecnologia">
+                        <i class="devicon-c-plain colored"></i>
+                        <span>C</span>
+                    </div>
+
+                    <div class="tecnologia">
+                        <i class="devicon-cplusplus-plain colored"></i>
+                        <span>C++</span>
+                    </div>
+
+                    <div class="tecnologia">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                             alt="Python">
+                        <span>Python</span>
+                    </div>
+
+                    <div class="tecnologia">
+                        <i class="devicon-javascript-plain colored"></i>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DESARROLLO WEB -->
+            <div class="card-tecnologia">
+
+                <h3>Desarrollo Web</h3>
+
+                <div class="tec-iconos">
+
+                    <div class="tecnologia">
+                        <i class="devicon-html5-plain colored"></i>
+                        <span>HTML5</span>
+                    </div>
+
+                    <div class="tecnologia">
+                        <i class="devicon-css3-plain colored"></i>
+                        <span>CSS3</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BASES DE DATOS -->
+            <div class="card-tecnologia">
+
+                <h3>Bases de Datos</h3>
+
+                <div class="tec-iconos">
+
+                    <div class="tecnologia">
+                        <i class="devicon-mysql-plain colored"></i>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="tecnologia">
+                        <img src="img/access-svgrepo-com.svg"
+                             alt="Microsoft Access">
+                        <span>Microsoft Access</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERRAMIENTAS -->
+            <div class="card-tecnologia">
+
+                <h3>Herramientas</h3>
+
+                <div class="tec-iconos">
+
+                    <div class="tecnologia">
+                        <i class="devicon-vscode-plain colored"></i>
+                        <span>Visual Studio Code</span>
+                    </div>
+
+                    <div class="tecnologia">
+                        <i class="devicon-git-plain colored"></i>
+                        <span>Git</span>
+                    </div>
+
+                    <div class="tecnologia">
+                        <i class="devicon-github-original colored"></i>
+                        <span>GitHub</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- APRENDIZAJE ACTUAL -->
+            <div class="card-tecnologia">
+
+                <h3>Actualmente profundizando</h3>
+
+                <div class="tec-iconos">
+
+                    <div class="tecnologia">
+                        <img src="img/pwa-svgrepo-com.svg"
+                             alt="Progressive Web App">
+                        <span>Aplicaciones Web Progresivas</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROYECTOS -->
+    <section class="proyectos">
+
+        <h2 id="seccion4">Proyectos</h2>
+
+        <p class="seccion-intro">
+            Algunos de los trabajos en los que he participado.
+        </p>
+
+
+        <!-- PROYECTO 1 -->
+        <article class="proyecto">
+
+            <div class="proyecto-header">
+
+                <h3>Sistema de Gestión de Bibliotecario</h3>
+
+                <div class="proyecto-links">
+                    <a href="#">GitHub</a>
+                    <a href="#">Sitio Web</a>
+                </div>
+
+            </div>
+
+
+            <div class="proyecto-contenido">
+
+                <div class="proyecto-info">
+
+                    <div class="proyecto-tecnologias">
+                        <i class="devicon-php-plain colored"></i>
+                        <i class="devicon-css3-plain colored"></i>
+                        <i class="devicon-apache-plain colored"></i>
+                        <i class="devicon-mysql-plain colored"></i>
+                    </div>
+
+                    <p>
+                        Sistema destinado a la gestión de una Biblioteca.
+
+                        Permite centralizar la información de los libros y facilitar
+                        las tareas administrativas.
+                    </p>
+
+                </div>
+
+
+                <div class="proyecto-demo">
+
+                    <img src="img/biblioteca1.jpeg"
+                         alt="Captura principal del Sistema de Gestión Bibliotecario">
+                    <img src="img/biblioteca2.jpeg">
+
+                </div>
+
+            </div>
+
+<!----
+            <div class="proyecto-galeria">
+
+                <img class="captura"
+                     src="https://picsum.photos/300/200?random=2"
+                     alt="Captura 1 del proyecto">
+
+                <img class="captura"
+                     src="https://picsum.photos/300/200?random=3"
+                     alt="Captura 2 del proyecto">
+
+                <img class="captura"
+                     src="https://picsum.photos/300/200?random=4"
+                     alt="Captura 3 del proyecto">
+
+            </div>--->
+
+        </article>
+
+
+        <!-- PROYECTO 2 -->
+        <article class="proyecto">
+
+            <div class="proyecto-header">
+
+                <h3>Portfolio Personal</h3>
+
+                <div class="proyecto-links">
+                    <a href="#">GitHub</a>
+                    <a href="#">Video Demo</a>
+                </div>
+
+            </div>
+
+
+            <div class="proyecto-contenido">
+
+                <div class="proyecto-info">
+
+                    <div class="proyecto-tecnologias">
+                        <i class="devicon-html5-plain colored"></i>
+                        <i class="devicon-css3-plain colored"></i>
+                        <i class="devicon-javascript-plain colored"></i>
+                    </div>
+
+                    <p>
+                        Portfolio personal desarrollado para presentar proyectos,
+                        tecnologías y experiencia profesional de manera clara
+                        y accesible.
+                    </p>
+
+                </div>
+
+
+                <div class="proyecto-demo">
+
+                    <img src="img/image.png"
+                         alt="Captura principal del portfolio">
+                    <img src="img/portfoliooscuro.png">
+
+                </div>
+
+            </div>
+
+<!---
+            <div class="proyecto-galeria">
+
+                <img class="captura"
+                     src="https://picsum.photos/300/200?random=6"
+                     alt="Captura 1 del portfolio">
+
+                <img class="captura"
+                     src="https://picsum.photos/300/200?random=7"
+                     alt="Captura 2 del portfolio">
+
+                <img class="captura"
+                     src="https://picsum.photos/300/200?random=8"
+                     alt="Captura 3 del portfolio">
+
+            </div>--->
+
+        </article>
+
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="seccion5">
+
+        <div class="contacto-icono">
+            <i class="fa-regular fa-envelope"></i>
+        </div>
+
+        <div class="contacto-texto">
+
+            <h2>Contacto</h2>
+
+            <p>
+                ¿Te gustaría trabajar juntos o tenés alguna consulta?
+                <strong>¡Escribime!</strong>
+            </p>
+
+        </div>
+
+        <a class="boton-contacto"
+           href="mailto:evfrias07@gmail.com">
+
+            <i class="fa-solid fa-paper-plane"></i>
+            Enviar mensaje
+
+        </a>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
